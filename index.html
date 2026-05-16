@@ -1,0 +1,519 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>muolk_prast | ملک پرست</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.8);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #d4a84f55;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #d4a84f;
+}
+
+.logo h1{
+    color:#d4a84f;
+    font-size:24px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-size:16px;
+}
+
+nav ul li a:hover{
+    color:#d4a84f;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:70px;
+    color:#d4a84f;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:750px;
+    line-height:2;
+    color:#ddd;
+    margin:auto;
+    font-size:18px;
+}
+
+/* TELEGRAM BUTTON */
+
+.telegram-btn{
+    margin-top:35px;
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#d4a84f,#ffe49c);
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(212,168,79,0.5);
+}
+
+.telegram-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px rgba(212,168,79,1);
+}
+
+/* SECTIONS */
+
+.section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    color:#d4a84f;
+    font-size:42px;
+    margin-bottom:45px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid #d4a84f33;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#d4a84f;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#d4a84f;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    line-height:1.9;
+    color:#ccc;
+}
+
+/* JOKE */
+
+.joke-box{
+    background:#111;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid #d4a84f44;
+    text-align:center;
+    font-size:24px;
+    line-height:2;
+}
+
+/* FORM */
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+form input,
+form textarea{
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    background:#111;
+    color:white;
+    border:1px solid #333;
+    font-size:16px;
+}
+
+form textarea{
+    resize:none;
+    height:150px;
+}
+
+form button{
+    padding:16px;
+    border:none;
+    border-radius:50px;
+    background:#d4a84f;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#888;
+    border-top:1px solid #d4a84f33;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h2{
+        font-size:45px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+
+<img src="photo_2026-04-23_10-12-28.jpg">
+
+<h1>ملک پرست</h1>
+
+</div>
+
+<ul>
+
+<li><a href="#">خانه</a></li>
+
+<li><a href="#news">اخبار</a></li>
+
+<li><a href="#jokes">جوک</a></li>
+
+<li><a href="#texts">متن ها</a></li>
+
+<li><a href="#admin">مدیر شدن</a></li>
+
+<li>
+<a href="https://t.me/muolk_prast" target="_blank">
+تلگرام
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>muolk_prast</h2>
+
+<p>
+به سایت رسمی ملک پرست خوش آمدید.  
+اخبار روز، جوک های خنده دار، متن های خاص و مطالب جذاب اینترنت را اینجا ببینید.
+</p>
+
+<a href="https://t.me/muolk_prast" target="_blank">
+
+<button class="telegram-btn">
+
+ورود به کانال تلگرام
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- NEWS -->
+
+<section class="section" id="news">
+
+<h2 class="section-title">اخبار روز</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>خبر تکنولوژی</h3>
+
+<p>
+هوش مصنوعی آینده طراحی سایت و برنامه نویسی را تغییر داده است.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>خبر اینترنت</h3>
+
+<p>
+سایت های مدرن با افکت های سه بعدی بسیار ترند شده اند.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>خبر جدید</h3>
+
+<p>
+شبکه های اجتماعی هر روز قابلیت های جدید اضافه می کنند.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- JOKES -->
+
+<section class="section" id="jokes">
+
+<h2 class="section-title">جوک های خنده دار</h2>
+
+<div class="joke-box" id="joke">
+
+😂 استاد گفت پروژه کو؟  
+گفتم هنوز در مرحله لودینگ است 😂
+
+</div>
+
+</section>
+
+<!-- TEXTS -->
+
+<section class="section" id="texts">
+
+<h2 class="section-title">متن های جالب</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>متن خاص</h3>
+
+<p>
+افراد قوی در سکوت روی آینده خود کار می‌کنند.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>متن انگیزشی</h3>
+
+<p>
+هر روز بهتر از دیروز شو.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>متن ترند</h3>
+
+<p>
+موفقیت نتیجه تکرار تلاش های کوچک است.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ADMIN -->
+
+<section class="section" id="admin">
+
+<h2 class="section-title">درخواست مدیر شدن</h2>
+
+<form>
+
+<input type="text" placeholder="نام کامل">
+
+<input type="number" placeholder="سن">
+
+<input type="text" placeholder="تجربه">
+
+<textarea placeholder="چرا میخواهید مدیر شوید؟"></textarea>
+
+<button type="submit">
+
+ارسال درخواست
+
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 muolk_prast | ملک پرست
+
+</footer>
+
+<script>
+
+const jokes = [
+
+"😂 وقتی اینترنت ضعیف باشد، آدم معنی واقعی صبر را میفهمد 😂",
+
+"🤣 دوستم گفت برنامه نویس میشوم، هنوز فایل را save بلد نیست 🤣",
+
+"😂 وقتی کد بدون ارور اجرا شود، احساس پادشاهی میکنی 😂",
+
+"🤣 استاد گفت پروژه گروهی، آخرش یک نفر همه کارها را انجام داد 🤣"
+
+];
+
+setInterval(()=>{
+
+const random = Math.floor(Math.random()*jokes.length);
+
+document.getElementById("joke").innerText = jokes[random];
+
+},4000);
+
+</script>
+
+</body>
+</html>
+```
